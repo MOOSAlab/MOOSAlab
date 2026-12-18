@@ -9,7 +9,11 @@
 <p>
   <a href="https://musawiki.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.youtube.com/@MusaWithPython"><img src="https://img.shields.io/badge/YouTube-181818?style=for-the-badge&logo=youtube&logoColor=red" alt="YouTube" /></a>
-  <a href="https://www.linkedin.com/in/musa-khan-653160401/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/musa-khan-653160401/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+<a href="https://www.kaggle.com/moosasamikhan">
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+</a>
 </p>
 
 </div>
@@ -94,7 +98,8 @@ If you're interested in Python, data science, or building projects, let's connec
 
 <a href="https://github.com/MOOSAlab">GitHub</a> •
 <a href="https://www.linkedin.com/in/musa-khan-653160401/">LinkedIn</a> •
-<a href="https://www.youtube.com/@MusaWithPython">YouTube</a>
+<a href="https://www.youtube.com/@MusaWithPython">YouTube</a> •
+<a href="https://www.kaggle.com/moosasamikhan">Kaggle</a>
 
 </div>
 
